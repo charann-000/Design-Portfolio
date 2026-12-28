@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 240 240" width="240" height="240">
+<defs>
+<g id="petal" fill="none" stroke="#faf0ca" stroke-width="1.8" stroke-linejoin="round">
+<path d="M0 0L-36 -36C-51 -51 -29 -65 -18 -54L8 -28C20 -16 35 -33 24 -44L-8 -76C-20 -88 0 -107 10 -91Q13 -84 6 -77L-24 -44C-35 -33 -20 -16 -8 -28L18 -54C29 -65 51 -51 36 -36Z"/>
+<path d="M-12 -60Q0 -48 12 -60Q0 -72 -12 -60Z" fill="#9e2a2b" stroke-width="1.25"/>
+</g>
+<g id="dots" fill="#faf0ca">
+<circle cy="-20" r="2.6"/><circle cy="-40" r="2.6"/><circle cy="-84" r="2.6"/>
+<circle cx="25" cy="-46" r="2.6"/><circle cx="-25" cy="-46" r="2.6"/>
+<circle cx="22" cy="-22" r="2.5"/><circle cx="52" cy="-52" r="2.5"/>
+</g>
+<g id="small" fill="none" stroke="#faf0ca" stroke-width="1.6">
+<path d="M0 -43Q21 -25 0 -6Q-21 -25 0 -43ZM0 43Q21 25 0 6Q-21 25 0 43ZM-43 0Q-25 -21 -6 0Q-25 21 -43 0ZM43 0Q25 -21 6 0Q25 21 43 0Z"/>
+<rect x="-15" y="-15" width="30" height="30" rx="6" transform="rotate(45)"/>
+<circle r="4" fill="#9e2a2b"/><path d="M-18 -18h1M18 -18h1M-18 18h1M18 18h1" stroke-width="5" stroke-linecap="round"/>
+</g>
+</defs>
+<g transform="translate(120 120)" opacity=".34">
+<use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(90)"/><use xlink:href="#petal" transform="rotate(180)"/><use xlink:href="#petal" transform="rotate(270)"/>
+<use xlink:href="#dots"/><use xlink:href="#dots" transform="rotate(90)"/><use xlink:href="#dots" transform="rotate(180)"/><use xlink:href="#dots" transform="rotate(270)"/>
+<circle r="8" fill="#9e2a2b" stroke="#faf0ca" stroke-width="2"/>
+</g>
+<g opacity=".27"><use xlink:href="#small"/><use xlink:href="#small" x="240"/><use xlink:href="#small" y="240"/><use xlink:href="#small" x="240" y="240"/></g>
+</svg>
